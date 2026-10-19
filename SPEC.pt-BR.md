@@ -252,7 +252,7 @@ maior. Duas campanhas do próprio registro do publicador ilustram:
 
 | Campanha | Fator | Denominador | Proveniência |
 |----------|-------|-------------|--------------|
-| `P2` | 1,80 tCO₂e/t | Peso líquido de lote, todos os materiais | 107 lotes pesados · 808,0 t → 1.454,4 tCO₂e |
+| `P2` | 1,80 tCO₂e/t | Peso líquido de lote, todos os materiais | 808,0 t de peso líquido de lote (107 registros de expedição) → 1.454,4 tCO₂e |
 | `B1` | 1,50 tCO₂e/t | Somente ferroso recuperado | 682 t de ferroso → 1.023 tCO₂e |
 
 Os fatores diferem em 20 %. Mas aplicar o fator do P2 à *arqueação em leve declarada* do B1, de
@@ -332,8 +332,8 @@ de calibração, melhora materialmente a versão 0.4.
 
 Duas campanhas são publicadas como referência.
 
-**P2** — pórtico de cais em terminal portuário brasileiro: 808,0 t recuperadas em 107 cargas
-pesadas contra levantamento estrutural de 692,64 t, sob plano de corte selado por engenheiro
+**P2** — pórtico de cais em terminal portuário brasileiro: 808,0 t recuperadas, pesadas na portaria do terminal e pelo
+comprador, contra levantamento estrutural de 692,64 t, sob plano de corte selado por engenheiro
 registrado. Ver [reference/p2-campaign.md](reference/p2-campaign.md).
 
 **B1** — duas barcas históricas de passageiros, 2020: 724,695 t de aço ferroso pesadas em 123

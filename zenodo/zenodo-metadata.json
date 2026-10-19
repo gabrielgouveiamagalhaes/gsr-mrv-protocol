@@ -1,0 +1,30 @@
+{
+  "title": "MRV-P Protocol v0.4 — an open protocol for auditable measurement of steel recovered in ship and port dismantling",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "license": "cc-by-4.0",
+  "version": "0.4",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Gouveia Magalhães, Gabriel",
+      "affiliation": "Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio) / GSR Logística Reversa Naval",
+      "orcid": "0009-0001-2760-7545"
+    }
+  ],
+  "keywords": [
+    "ship recycling",
+    "decommissioning",
+    "MRV",
+    "measurement reporting and verification",
+    "circular economy",
+    "steel recovery",
+    "chain of custody",
+    "Hong Kong Convention",
+    "ESPR",
+    "urban mining",
+    "reverse logistics"
+  ],
+  "description": "MRV-P specifies how recovered steel mass is measured, evidenced, scored and reconciled in the dismantling of ships, port equipment and comparable steel-bearing industrial assets. It sets the unit of measurement at the load rather than the campaign; requires an evidence layer per measurement (original ticket, reconstructed record or estimate, weighted 1.00 / 0.60 / 0.30); scores each lot on six dimensions and carries a separate confidence tier stating whether the evidence agrees with itself; requires reconciliation against official weight, with divergence beyond 0.15 going to review rather than to estimate revision; and requires the implementer to publish its own estimating error and its carbon factors with their denominator. Published openly so that a second party — including a competitor — can implement it and obtain a comparable number. Version 0.4 is a draft for comment: it codifies a method already in production, derived from one fully instrumented campaign, and has not been ratified by any standards body.",
+  "notes": "Published by GSR Logística Reversa Naval. Free to implement by anyone, including competitors. Includes two machine-readable campaign examples (P2, a ship-to-shore gantry crane; B1) conforming to the protocol schema."
+}

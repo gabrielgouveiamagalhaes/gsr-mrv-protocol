@@ -13,7 +13,7 @@ Ship-to-shore gantry crane (portainer), dismantled and removed at a Brazilian po
 |----------|-------|-------|
 | Structural take-off | 692.64 t | Cut plan sealed by an engineer registered with CREA-RJ |
 | Weighed mass | 808.0 t | Certified weighbridge |
-| Loads | 107 | One weighing per vehicle movement |
+| Dispatch records | 107 | 34 individual loads; 73 split per trip from an aggregate entry |
 | Calibration factor `k` | **1.167** | 808.0 / 692.64 |
 
 The 1.167 divergence between engineering prediction and physical reality was not absorbed. It was
@@ -59,9 +59,9 @@ overstatement.
 | Revenue | R$ 1,768,931 |
 | Direct cost | R$ 956,000 |
 | Direct operating margin | ≈ 46 % |
-| Execution | 30 days against a six-month reference schedule |
+| Execution | 33 days on the quay (21 June–23 July 2021) against a six-month reference schedule |
 
 Note for readers of the associated papers: the SBPO 2026 paper reports a **segregation premium**
-of R$ 556,931 (+45.9 %) measured against a counterfactual of undifferentiated scrap pricing. That
+of R$ 556,931 (+46.0 %) measured against a counterfactual of undifferentiated scrap pricing. That
 is a different computation from the operating margin above, which happens to land at a similar
 percentage. The two SHALL NOT be conflated.

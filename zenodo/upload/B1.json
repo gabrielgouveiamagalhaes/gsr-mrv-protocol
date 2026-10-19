@@ -1,0 +1,128 @@
+{
+  "protocol_version": "0.4",
+  "campaign": {
+    "id": "B1",
+    "label": "Vital Brazil & Itapuca, passenger ferries",
+    "asset_type": "monocoque_steel_hull",
+    "period": "2020-02/2020-10",
+    "facility": "GSR 999 · Gradim, Sao Goncalo / RJ"
+  },
+  "streams": [
+    {
+      "material": "steel_ferrous",
+      "mass_t": 724.695,
+      "measurement": "per_load",
+      "loads": 123,
+      "weighbridge_certified": true,
+      "evidence": {
+        "E1": 0.0,
+        "E2": 724.695,
+        "E3": 0.0
+      }
+    },
+    {
+      "material": "equipment",
+      "mass_t": 42.444,
+      "measurement": "estimated",
+      "weighbridge_certified": false,
+      "evidence": {
+        "E3": 42.444
+      }
+    },
+    {
+      "material": "wire_copper",
+      "mass_t": 8.489,
+      "measurement": "estimated",
+      "weighbridge_certified": false,
+      "evidence": {
+        "E3": 8.489
+      }
+    },
+    {
+      "material": "electric_motors",
+      "mass_t": 4.244,
+      "measurement": "estimated",
+      "weighbridge_certified": false,
+      "evidence": {
+        "E3": 4.244
+      }
+    },
+    {
+      "material": "bronze",
+      "mass_t": 4.244,
+      "measurement": "estimated",
+      "weighbridge_certified": false,
+      "evidence": {
+        "E3": 4.244
+      }
+    },
+    {
+      "material": "valves",
+      "mass_t": 8.489,
+      "measurement": "estimated",
+      "weighbridge_certified": false,
+      "evidence": {
+        "E3": 8.489
+      }
+    },
+    {
+      "material": "wood",
+      "mass_t": 101.865,
+      "measurement": "estimated",
+      "weighbridge_certified": false,
+      "evidence": {
+        "E3": 101.865
+      }
+    },
+    {
+      "material": "residue",
+      "mass_t": 67.91,
+      "measurement": "estimated",
+      "weighbridge_certified": false,
+      "evidence": {
+        "E3": 67.91
+      }
+    }
+  ],
+  "declared": {
+    "basis": "ldt",
+    "mass_t": 962.38,
+    "source": "Tribunal Maritimo registration"
+  },
+  "reconciliation": {
+    "delta": 0.15,
+    "checks": [
+      {
+        "label": "steel declared vs sum of line items",
+        "expected_t": 681.765,
+        "observed_t": 724.695,
+        "cause": "Range error in the source spreadsheet: the TOTAL cell summed B1:B118 while load records run to row 125. The seven omitted expeditions (2020-09-30 to 2020-10-08) are exactly 42,930 kg. The sum of the 123 expeditions, 724,695 kg, is authoritative; 681,765 kg is the figure the source document declared and is retained here under requirement 7.1."
+      }
+    ]
+  },
+  "scoring": {
+    "lot_scores_computed": false,
+    "computed_not_entered": false,
+    "confidence_tiers": false,
+    "gating_enforced": false,
+    "quality_gate": false,
+    "divergences_retained": true,
+    "no_estimate_revision": true
+  },
+  "carbon": {
+    "factor_tco2e_per_t": 1.5,
+    "denominator": "recovered ferrous only",
+    "methodology": "gs_vm0041",
+    "uncertainty_pct": 10,
+    "imported_from_other_campaign": false,
+    "modelled_defaults_labelled": true
+  },
+  "audit": {
+    "append_only": false,
+    "single_source_of_truth": true,
+    "inconsistency_blocks_certification": false
+  },
+  "attestation": {
+    "independent_third_party": false
+  }
+}

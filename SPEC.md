@@ -245,7 +245,7 @@ error lives. Two campaigns in the publisher's own record illustrate it:
 
 | Campaign | Factor | Denominator | Provenance |
 |----------|--------|-------------|------------|
-| `P2` | 1.80 tCO₂e/t | Net lot weight, all materials | 107 weighed lots · 808.0 t → 1,454.4 tCO₂e |
+| `P2` | 1.80 tCO₂e/t | Net lot weight, all materials | 808.0 t net lot weight (107 dispatch records) → 1,454.4 tCO₂e |
 | `B1` | 1.50 tCO₂e/t | Recovered ferrous only | 682 t ferrous → 1,023 tCO₂e |
 
 The factors differ by 20 %. But applying P2's factor to B1's *declared lightweight displacement*
@@ -331,8 +331,8 @@ supplies a second calibration factor, materially improves version 0.2.
 
 Two campaigns are published as references.
 
-**P2** — a ship-to-shore gantry crane at a Brazilian port terminal: 808.0 t recovered across 107
-weighed loads against a 692.64 t structural take-off, under a cut plan sealed by a registered
+**P2** — a ship-to-shore gantry crane at a Brazilian port terminal: 808.0 t recovered, weighed at the terminal gate and by the
+buyer, against a 692.64 t structural take-off, under a cut plan sealed by a registered
 engineer. See [reference/p2-campaign.md](reference/p2-campaign.md).
 
 **B1** — two historic passenger ferries, 2020: 724.695 t of ferrous steel weighed across 123
