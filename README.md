@@ -2,7 +2,7 @@
 
 **An open protocol for auditable measurement of steel recovered in ship and port dismantling.**
 
-Current version: **0.4 — draft for comment** · [Read the spec →](SPEC.md) · [Versão em português →](SPEC.pt-BR.md)
+Current version: **0.5 — draft for comment** · [Read the spec →](SPEC.md) · [Versão em português →](SPEC.pt-BR.md)
 
 ---
 
@@ -12,10 +12,12 @@ In current practice, recoverable steel in dismantling is estimated from lightwei
 tonnage or from manufacturer data sheets, and rarely measured. Traceability, circular-economy and
 carbon claims are then built on top of that single estimate, and inherit its error.
 
-The Hong Kong Convention entered into force in June 2025 and requires chain of custody and audit
-of the physical destination of steel. The EU delegated act for iron and steel under the ESPR is
-expected in 2026, with enforcement to follow. Both assume a record-keeping capability that most
-facilities do not have.
+The Hong Kong Convention entered into force on 26 June 2025. It tracks hazardous materials and
+closes each recycling with a Statement of Completion, which records no quantities or destinations
+of recovered materials. The EU Ship Recycling Regulation requires waste quantities to be
+documented. Neither requires each weighed load of steel to be reconciled against the asset and
+linked to its destination. Iron and steel are among the first product groups in the EU's ESPR working plan. The record-keeping capability these instruments leave open is one
+most facilities do not have.
 
 This protocol specifies that capability, in a form a second party can implement.
 
@@ -41,6 +43,10 @@ This protocol specifies that capability, in a form a second party can implement.
 | 1 | **Measured** | Any yard with a certified weighbridge. Start here — no software required. |
 | 2 | **Scored** | Facilities running a compliance system. |
 | 3 | **Attested** | Level 2 plus independent third-party attestation. |
+
+New to this? Start with the two-page [Level 1 guide](adoption/LEVEL1_GUIDE.md)
+([versão em português](adoption/GUIA_NIVEL1.pt-BR.md)) and the
+[load record template](adoption/load_record_template.csv).
 
 The publisher operates at **Level 2** on its reference campaign, and files a **non-conformance**
 on its second one. Both declarations are published in
@@ -87,7 +93,7 @@ python3 tools/render.py SPEC.pt-BR.md build/SPEC_PT.html
 The most useful contributions are adversarial. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - A **second calibration factor** from a different asset type is the single highest-value
-  contribution — it is what turns `k = 1.167` from a hypothesis into a model. The publisher tried
+  contribution — it is what turns `k = 1.155` from a hypothesis into a model. The publisher tried
   to supply one from its own second campaign and could not; see
   [reference/b1-campaign.md](reference/b1-campaign.md).
 - Evidence that the clause 4 or clause 6 weights are wrong.

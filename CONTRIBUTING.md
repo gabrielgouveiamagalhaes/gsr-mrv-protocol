@@ -7,7 +7,7 @@ first are the ones most likely to change the specification.
 
 ### 1. A second calibration factor
 
-Clause 8 publishes `k = 1.167` from one ship-to-shore gantry crane. One asset of one type is a
+Clause 8 publishes `k = 1.155` from one ship-to-shore gantry crane. One asset of one type is a
 hypothesis. If you run a campaign with an engineering take-off and per-load weighing, the ratio
 you obtain is the most valuable thing you can send, whatever it turns out to be — including a
 value that contradicts ours.

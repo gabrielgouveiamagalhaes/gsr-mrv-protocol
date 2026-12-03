@@ -1,23 +1,44 @@
 {
-  "protocol_version": "0.4",
+  "protocol_version": "0.5",
   "campaign": {
     "id": "P2",
     "label": "Ship-to-shore gantry crane, port terminal",
     "asset_type": "portainer",
-    "period": "2021-07",
+    "period": "2021-06/2022-01",
     "facility": "GSR 999 · Gradim, Sao Goncalo / RJ"
   },
   "streams": [
     {
-      "material": "steel_ferrous",
-      "mass_t": 808.0,
+      "material": "steel_scrap_buyer_weighed",
+      "mass_t": 390.38,
       "measurement": "per_load",
-      "loads": 107,
+      "loads": 58,
       "weighbridge_certified": true,
       "evidence": {
-        "E1": 458.7,
-        "E2": 349.3,
+        "E1": 47.63,
+        "E2": 342.75,
         "E3": 0.0
+      }
+    },
+    {
+      "material": "steel_sections_ledger",
+      "mass_t": 391.88,
+      "measurement": "operator_ledger",
+      "loads": 24,
+      "weighbridge_certified": false,
+      "evidence": {
+        "E1": 39.17,
+        "E2": 0.0,
+        "E3": 352.71
+      }
+    },
+    {
+      "material": "steel_scrap_balance",
+      "mass_t": 17.74,
+      "measurement": "balance",
+      "weighbridge_certified": false,
+      "evidence": {
+        "E3": 17.74
       }
     }
   ],
@@ -40,12 +61,8 @@
     "no_estimate_revision": true
   },
   "carbon": {
-    "factor_tco2e_per_t": 1.8,
-    "denominator": "net lot weight, all materials",
-    "methodology": "gs_vm0041",
-    "uncertainty_pct": 10,
-    "imported_from_other_campaign": false,
-    "modelled_defaults_labelled": true
+    "factor_tco2e_per_t": null,
+    "note": "Withdrawn in 0.5. The 1.80 tCO2e/t figure published in 0.4 carried a methodology label that does not apply to steel recycling. No avoided-emissions figure is claimed for this campaign."
   },
   "audit": {
     "append_only": true,

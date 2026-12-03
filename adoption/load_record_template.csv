@@ -1,0 +1,2 @@
+campaign_id,lot_id,load_id,date,vehicle_plate,material,gross_kg,tare_kg,net_kg,weighbridge_id,weighbridge_certificate_valid_until,ticket_number,evidence_layer,ticket_retained,consignee,destination,waste_manifest_no,invoice_no,price_per_tonne,notes
+EXAMPLE,L01,0001,2027-01-15,ABC1D23,steel_ferrous,38240,14180,24060,gate-scale-1,2027-06-30,000123,E1,Y,Example Steel Mill,City / State,MTR-000000,NF-000000,0.00,Delete this example row before use

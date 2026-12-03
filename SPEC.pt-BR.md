@@ -1,6 +1,6 @@
 # Protocolo MRV-P
 
-**Versão 0.4 — minuta para comentários**
+**Versão 0.5 — minuta para comentários**
 Protocolo aberto para mensuração auditável de aço recuperado em desmantelamento naval-portuário.
 
 Publicado pela GSR Logística Reversa Naval. Livre para implementação por qualquer parte,
@@ -13,9 +13,10 @@ inclusive concorrentes.
 
 ## 0. Situação deste documento
 
-Esta é uma **minuta para comentários**, não uma norma acabada. Ela codifica um método já
-implementado e em operação, derivado de uma campanha integralmente instrumentada e de um conjunto
-de trabalhos submetidos a revisão por pares. Não foi ratificada por nenhum organismo de
+Esta é uma **minuta para comentários**, não uma norma acabada. Ela codifica uma prática que o
+publicador usou nas próprias obras de desmonte entre 2019 e 2022 e aplicou depois aos registros de
+duas delas. O publicador não executa desmonte desde 2023, e nenhuma segunda parte implementou o
+protocolo até aqui. Não foi ratificada por nenhum organismo de
 normalização, e ainda não existe esquema de avaliação da conformidade para ela.
 
 É publicada abertamente por uma razão específica. Um método de mensuração que só o próprio autor
@@ -206,7 +207,9 @@ subsequentes.
 ```
 k = P_pesada / P_levantamento
 
-Campanha de referência:  808,0 t pesadas ÷ 692,64 t de levantamento estrutural  ⇒  k = 1,167
+Campanha de referência:  800,0 t no controle do operador ÷ 692,64 t de levantamento estrutural  ⇒  k = 1,155
+                         (massa de controle; 429,6 t dela constam de registros de pesagem de terceiros —
+                          ver reference/p2-campaign.md)
 ```
 
 Uma instalação que não consegue declarar o próprio erro de estimativa não consegue produzir balanço
@@ -235,7 +238,7 @@ nunca estiveram no escopo.
 
 | Campanha | Razão | Valor | Base do denominador |
 |----------|-------|-------|---------------------|
-| `P2` | `k` | **1,167** | Levantamento estrutural selado, 692,64 t |
+| `P2` | `k` | **1,155** | Levantamento estrutural selado, 692,64 t |
 | `B1` | `r` | **0,753** | LDT declarada, 962,38 t (ferroso recuperado 724,695 t) |
 
 Estes dois números NÃO DEVEM ser comparados entre si. São publicados juntos para tornar a
@@ -252,8 +255,12 @@ maior. Duas campanhas do próprio registro do publicador ilustram:
 
 | Campanha | Fator | Denominador | Proveniência |
 |----------|-------|-------------|--------------|
-| `P2` | 1,80 tCO₂e/t | Peso líquido de lote, todos os materiais | 107 lotes pesados · 808,0 t → 1.454,4 tCO₂e |
+| `P2` | 1,80 tCO₂e/t | Peso líquido de lote, todos os materiais | 800,0 t de massa de controle → 1.440,0 tCO₂e. Retirado como afirmação na 0.5: ver reference/p2-campaign.md |
 | `B1` | 1,50 tCO₂e/t | Somente ferroso recuperado | 682 t de ferroso → 1.023 tCO₂e |
+
+As duas cifras estão retiradas como afirmação na versão 0.5: o rótulo de metodologia sob o qual
+foram registradas não se aplica à reciclagem de aço, e a massa do B1 mostrada é anterior à correção
+da v0.4. A tabela permanece porque a aritmética da regra do denominador não depende de nenhuma delas.
 
 Os fatores diferem em 20 %. Mas aplicar o fator do P2 à *arqueação em leve declarada* do B1, de
 962 t, reportaria **1.731,6 tCO₂e contra as 1.023 efetivamente registradas — 69 % de
@@ -306,7 +313,8 @@ material nomeada** dentro da campanha.
 
 Sem escopo por corrente, o implementador que detém uma corrente bem medida dentro de uma campanha
 mal medida não tem como reportar a parte sólida, e a resposta racional passa a ser não reportar
-nada.
+nada. A declaração P2 do próprio publicador é exatamente esse caso: não conforme como campanha,
+Nível 2 para a corrente que o comprador principal pesou carga a carga.
 
 ## 12. Limites conhecidos desta versão
 
@@ -316,7 +324,7 @@ Leia isto antes de citar o protocolo.
   Codificam um juízo sobre o que importa, e nenhum estudo demonstra ainda que estes coeficientes
   específicos superem alternativas.
 - `δ = 0,15` é, do mesmo modo, tolerância escolhida.
-- O fator de calibração `k = 1,167` continua vindo de **um ativo de um tipo**. Uma segunda campanha
+- O fator de calibração `k = 1,155` continua vindo de **um ativo de um tipo**. Uma segunda campanha
   foi testada contra ele e não o resolveu: aquela campanha não tem levantamento estrutural, apenas
   LDT declarada, e portanto produz `r`, não `k`.
 - `r = 0,753` igualmente repousa sobre uma campanha de um tipo de ativo.
@@ -332,12 +340,12 @@ de calibração, melhora materialmente a versão 0.4.
 
 Duas campanhas são publicadas como referência.
 
-**P2** — pórtico de cais em terminal portuário brasileiro: 808,0 t recuperadas em 107 cargas
-pesadas contra levantamento estrutural de 692,64 t, sob plano de corte selado por engenheiro
+**P2** — pórtico de cais em terminal portuário brasileiro: 800,0 t recuperadas segundo o controle do operador, das quais 390,4 t
+constam carga a carga dos registros de pesagem do próprio comprador principal, contra levantamento estrutural de 692,64 t, sob plano de corte selado por engenheiro
 registrado. Ver [reference/p2-campaign.md](reference/p2-campaign.md).
 
-**B1** — duas barcas históricas de passageiros, 2020: 724,695 t de aço ferroso pesadas em 123
-expedições contra LDT declarada de 962,38 t. Incluída na v0.2 para testar a cláusula 8, o que não
+**B1** — duas barcas históricas de passageiros, 2020: 724,695 t de aço ferroso registradas em 123
+expedições na planilha do operador, sem tíquetes remanescentes, contra LDT declarada de 962,38 t. Incluída na v0.2 para testar a cláusula 8, o que não
 confirmou; produziu a cláusula 8.1 em seu lugar. Ver
 [reference/b1-campaign.md](reference/b1-campaign.md).
 

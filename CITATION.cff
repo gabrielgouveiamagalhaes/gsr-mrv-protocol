@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you implement or reference this protocol, please cite it as below."
+title: "MRV-P Protocol: an open protocol for auditable measurement of steel recovered in ship and port dismantling"
+abstract: "Specifies the unit at which recovered mass is measured, the evidence layer each measurement carries, the arithmetic by which a campaign's material balance is scored and reconciled, and what an implementer must publish alongside the result."
+version: "0.5"
+date-released: "2026-12-03"
+license: CC-BY-4.0
+type: software
+authors:
+  - family-names: "Gouveia Magalhães"
+    given-names: "Gabriel"
+    orcid: "https://orcid.org/0009-0001-2760-7545"
+    affiliation: "PUC-Rio / GSR Logística Reversa Naval"
+keywords:
+  - ship recycling
+  - decommissioning
+  - MRV
+  - chain of custody
+  - Hong Kong Convention
+  - circular economy

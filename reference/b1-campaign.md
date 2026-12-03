@@ -46,7 +46,7 @@ clause 8.1.
 | **`r` = ferrous / LDT** | **0.753** | — |
 
 `r = 0.753` is the first published number quantifying how far a declared LDT sits from recovered
-ferrous mass. It is not an error ratio and SHALL NOT be compared with P2's `k = 1.167`. It is
+ferrous mass. It is not an error ratio and SHALL NOT be compared with P2's `k = 1.155`. It is
 evidence for clause 2: an estimate built on LDT is estimating a different quantity from the one
 that leaves the site on a truck.
 
@@ -102,6 +102,10 @@ This is recorded here rather than corrected, because the publisher does not yet 
 to correct it with. It is the clearest available illustration of why the protocol was written.
 
 ## Carbon
+
+*Withdrawn in v0.5.* The figures below were filed under a methodology label that does not apply to
+steel recycling, and the denominator predates the v0.4 mass correction. They are kept only because
+clause 9.1 uses them to illustrate the denominator rule.
 
 | Quantity | Value |
 |----------|-------|

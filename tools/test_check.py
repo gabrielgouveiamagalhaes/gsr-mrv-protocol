@@ -34,16 +34,16 @@ def test_p2():
     print("P2 — must reproduce conformance/declarations/P2.md")
     rec = load("P2")
     r, level, (kind, val, _), measured, unmeasured = evaluate(rec)
-    expect("campaign level", level, 2)
+    expect("campaign level", level, 0)
+    expect("2.1 fails", "2.1" in r.failed, True)
+    expect("unmeasured stream count", len(unmeasured), 2)
     expect("ratio kind", kind, "k")
-    expect("k value (3dp)", round(val, 3), 1.167)
-    expect("all streams measured", len(unmeasured), 0)
-    expect("no failing clauses", sorted(r.failed), [])
-    # Level 3 is blocked by attestation alone
-    rec3 = json.loads(json.dumps(rec))
-    rec3["attestation"]["independent_third_party"] = True
-    _, level3, _, _, _ = evaluate(rec3)
-    expect("level 3 once attested", level3, 3)
+    # documented fraction of the take-off, not a calibration factor
+    expect("documented / take-off (3dp)", round(val, 3), 0.564)
+    buyer = [s for s in measured if s["material"] == "steel_scrap_buyer_weighed"][0]
+    expect("buyer-weighed stream level", stream_level(rec, buyer), 2)
+    expect("layers sum to ledger mass",
+           round(sum(sum(s["evidence"].values()) for s in rec["streams"]), 2), 800.0)
 
 
 def test_b1():
@@ -98,7 +98,10 @@ def test_unexplained_difference_guard():
 def test_imported_factor():
     print("\nGuard — an imported carbon factor must fail clause 9.1b")
     rec = load("P2")
-    rec["carbon"]["imported_from_other_campaign"] = True
+    rec["streams"] = rec["streams"][:1]          # the one stream that reaches Level 2
+    rec["carbon"] = {"factor_tco2e_per_t": 1.0, "denominator": "net lot weight",
+                     "methodology": "test", "uncertainty_pct": 10,
+                     "imported_from_other_campaign": True}
     r, level, _, _, _ = evaluate(rec)
     expect("9.1b fails", "9.1b" in r.failed, True)
     expect("level capped at 2", level, 2)  # 9.1b only gates Level 3

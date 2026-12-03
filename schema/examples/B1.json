@@ -1,5 +1,5 @@
 {
-  "protocol_version": "0.4",
+  "protocol_version": "0.5",
   "campaign": {
     "id": "B1",
     "label": "Vital Brazil & Itapuca, passenger ferries",
@@ -110,12 +110,8 @@
     "no_estimate_revision": true
   },
   "carbon": {
-    "factor_tco2e_per_t": 1.5,
-    "denominator": "recovered ferrous only",
-    "methodology": "gs_vm0041",
-    "uncertainty_pct": 10,
-    "imported_from_other_campaign": false,
-    "modelled_defaults_labelled": true
+    "factor_tco2e_per_t": null,
+    "note": "Withdrawn in 0.5. The 1.50 tCO2e/t figure carried a methodology label that does not apply to steel recycling. No avoided-emissions figure is claimed for this campaign."
   },
   "audit": {
     "append_only": false,

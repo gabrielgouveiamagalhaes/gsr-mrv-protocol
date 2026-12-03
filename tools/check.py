@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reference conformance checker for the MRV-P Protocol (v0.4).
+"""Reference conformance checker for the MRV-P Protocol (v0.5).
 
 Reads a campaign record (JSON) and reports, clause by clause, which requirements
 are met and which conformance level the record supports — at campaign scope and,

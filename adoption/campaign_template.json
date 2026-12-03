@@ -1,0 +1,58 @@
+{
+  "protocol_version": "0.5",
+  "campaign": {
+    "id": "YOUR-CAMPAIGN-ID",
+    "label": "Asset and site, in a few words",
+    "asset_type": "ship | platform | portainer | other",
+    "period": "YYYY-MM",
+    "facility": "Yard or site name"
+  },
+  "streams": [
+    {
+      "material": "steel_ferrous",
+      "mass_t": 0.0,
+      "measurement": "per_load",
+      "loads": 0,
+      "weighbridge_certified": false,
+      "evidence": {
+        "E1": 0.0,
+        "E2": 0.0,
+        "E3": 0.0
+      }
+    }
+  ],
+  "takeoff": {
+    "basis": "structural",
+    "mass_t": 0.0,
+    "sealed_by_registered_engineer": false
+  },
+  "reconciliation": {
+    "delta": 0.15,
+    "checks": []
+  },
+  "scoring": {
+    "lot_scores_computed": false,
+    "computed_not_entered": false,
+    "confidence_tiers": false,
+    "gating_enforced": false,
+    "quality_gate": false,
+    "divergences_retained": false,
+    "no_estimate_revision": false
+  },
+  "carbon": {
+    "factor_tco2e_per_t": 0.0,
+    "denominator": "state the denominator the factor was computed over",
+    "methodology": "",
+    "uncertainty_pct": 0,
+    "imported_from_other_campaign": false,
+    "modelled_defaults_labelled": false
+  },
+  "audit": {
+    "append_only": false,
+    "single_source_of_truth": false,
+    "inconsistency_blocks_certification": false
+  },
+  "attestation": {
+    "independent_third_party": false
+  }
+}

@@ -1,6 +1,6 @@
 # MRV-P Protocol
 
-**Version 0.4 — draft for comment**
+**Version 0.5 — draft for comment**
 An open protocol for auditable measurement of steel recovered in ship and port dismantling.
 
 Published by GSR Logística Reversa Naval. Free to implement, by anyone, including competitors.
@@ -9,9 +9,10 @@ Published by GSR Logística Reversa Naval. Free to implement, by anyone, includi
 
 ## 0. Status of this document
 
-This is a **draft for comment**, not a finished standard. It codifies a method already
-implemented and operating in production, derived from one fully instrumented campaign and a
-body of peer-reviewed work. It has not been ratified by any standards body, and no conformity
+This is a **draft for comment**, not a finished standard. It codifies a practice the
+publisher used on its own dismantling jobs between 2019 and 2022 and has since applied to the
+records of two of them. The publisher has not run a dismantling job since 2023, and no second
+party has implemented the protocol yet. It has not been ratified by any standards body, and no conformity
 assessment scheme exists for it yet.
 
 It is published openly for a specific reason. A measurement method that only its author can run
@@ -198,7 +199,9 @@ estimates.
 ```
 k = P_weighed / P_take-off
 
-Reference campaign:  808.0 t weighed ÷ 692.64 t structural take-off  ⇒  k = 1.167
+Reference campaign:  800.0 t in the operator's ledger ÷ 692.64 t structural take-off  ⇒  k = 1.155
+                     (ledger mass; 429.6 t of it is carried by third-party weighing records —
+                      see reference/p2-campaign.md)
 ```
 
 A facility that cannot state its own estimating error cannot produce an auditable material
@@ -227,7 +230,7 @@ outfitting and non-ferrous mass that was never in scope.
 
 | Campaign | Ratio | Value | Denominator basis |
 |----------|-------|-------|-------------------|
-| `P2` | `k` | **1.167** | Sealed structural take-off, 692.64 t |
+| `P2` | `k` | **1.155** | Sealed structural take-off, 692.64 t |
 | `B1` | `r` | **0.753** | Declared LDT, 962.38 t (ferrous recovered 724.695 t) |
 
 These two numbers SHALL NOT be compared with each other. They are published together to make the
@@ -245,8 +248,12 @@ error lives. Two campaigns in the publisher's own record illustrate it:
 
 | Campaign | Factor | Denominator | Provenance |
 |----------|--------|-------------|------------|
-| `P2` | 1.80 tCO₂e/t | Net lot weight, all materials | 107 weighed lots · 808.0 t → 1,454.4 tCO₂e |
+| `P2` | 1.80 tCO₂e/t | Net lot weight, all materials | 800.0 t ledger mass → 1,440.0 tCO₂e. Withdrawn as a claim in 0.5: see reference/p2-campaign.md |
 | `B1` | 1.50 tCO₂e/t | Recovered ferrous only | 682 t ferrous → 1,023 tCO₂e |
+
+Both figures are withdrawn as claims in version 0.5: the methodology label they were filed under
+did not apply to steel recycling, and the B1 mass shown predates its v0.4 correction. The table is
+kept because the arithmetic of the denominator rule does not depend on either.
 
 The factors differ by 20 %. But applying P2's factor to B1's *declared lightweight displacement*
 of 962 t would report **1,731.6 tCO₂e against the 1,023 actually recorded — a 69 % overstatement**,
@@ -299,8 +306,8 @@ stream** within a campaign.
 
 Without stream scoping, an implementer holding one well-measured stream inside a poorly-measured
 campaign has no way to report the part that is sound, and the rational response is to report
-nothing. The publisher's own B1 declaration is exactly this case: non-conforming as a campaign,
-Level 1 for its ferrous stream.
+nothing. The publisher's own P2 declaration is exactly this case: non-conforming as a campaign,
+Level 2 for the stream its main buyer weighed load by load.
 
 ## 12. Known limits of this version
 
@@ -310,7 +317,7 @@ Read this before citing the protocol.
   judgement about what matters, and no study yet demonstrates that these particular coefficients
   outperform alternatives.
 - `δ = 0.15` is likewise a chosen tolerance.
-- The calibration factor `k = 1.167` still comes from **one asset of one type**. Testing it
+- The calibration factor `k = 1.155` still comes from **one asset of one type**. Testing it
   against a second campaign (B1, two passenger ferries) did not settle it: that campaign has no
   structural take-off, only a declared LDT, and so yields `r`, not `k`. A second `k` remains the
   single highest-value open contribution — see [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -331,12 +338,12 @@ supplies a second calibration factor, materially improves version 0.2.
 
 Two campaigns are published as references.
 
-**P2** — a ship-to-shore gantry crane at a Brazilian port terminal: 808.0 t recovered across 107
-weighed loads against a 692.64 t structural take-off, under a cut plan sealed by a registered
+**P2** — a ship-to-shore gantry crane at a Brazilian port terminal: 800.0 t recovered by the operator's ledger, of which 390.4 t is
+carried load by load in the main buyer's own weighing records, against a 692.64 t structural take-off, under a cut plan sealed by a registered
 engineer. See [reference/p2-campaign.md](reference/p2-campaign.md).
 
-**B1** — two historic passenger ferries, 2020: 724.695 t of ferrous steel weighed across 123
-expeditions against a declared LDT of 962.38 t. Added in v0.2 to test clause 8, which it did not
+**B1** — two historic passenger ferries, 2020: 724.695 t of ferrous steel recorded across 123
+expeditions on the operator's spreadsheet, with no surviving tickets, against a declared LDT of 962.38 t. Added in v0.2 to test clause 8, which it did not
 confirm; it produced clause 8.1 instead. See [reference/b1-campaign.md](reference/b1-campaign.md).
 
 The method is documented in three papers co-authored with Prof. Fernanda Baião at PUC-Rio — two
